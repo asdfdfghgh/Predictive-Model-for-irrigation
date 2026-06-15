@@ -1,1 +1,1 @@
-# Preductive-Model-for-irrigation
+# Predictive-Model-for-irrigation
